@@ -4,7 +4,7 @@
 // from the service, an alert in the widget from the controller), never only the
 // console.
 //
-//   make test-unit WIDGET=fortiGuardThreatMap
+//   make test-unit WIDGET=fortiGuardThreatMapEnhanced
 
 global.jasmine = global.jasmine || {};
 require("angular");
@@ -113,7 +113,7 @@ describe("view controller load failure", () => {
     let scope;
     ngInject(["$controller", "$rootScope", ($controller, $rs) => {
       scope = $rs.$new();
-      $controller("fortiGuardThreatMap102DevCtrl", { $scope: scope });
+      $controller("fortiGuardThreatMapEnhanced202DevCtrl", { $scope: scope });
     }]);
     return scope;
   }

@@ -7,11 +7,11 @@
 (function () {
     angular
         .module('cybersponse')
-        .controller('editFortiGuardThreatMap102DevCtrl', editFortiGuardThreatMap102DevCtrl);
+        .controller('editFortiGuardThreatMapEnhanced202DevCtrl', editFortiGuardThreatMapEnhanced202DevCtrl);
 
-    editFortiGuardThreatMap102DevCtrl.$inject = ['$scope', '$uibModalInstance', 'config'];
+    editFortiGuardThreatMapEnhanced202DevCtrl.$inject = ['$scope', '$uibModalInstance', 'config'];
 
-    function editFortiGuardThreatMap102DevCtrl($scope, $uibModalInstance, config) {
+    function editFortiGuardThreatMapEnhanced202DevCtrl($scope, $uibModalInstance, config) {
         $scope.cancel = cancel;
         $scope.save = save;
         $scope.config = config;

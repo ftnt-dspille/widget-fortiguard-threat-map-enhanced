@@ -8,11 +8,11 @@
 (function () {
     angular
         .module('cybersponse')
-        .controller('fortiGuardThreatMap102DevCtrl', fortiGuardThreatMap102DevCtrl);
+        .controller('fortiGuardThreatMapEnhanced202DevCtrl', fortiGuardThreatMapEnhanced202DevCtrl);
 
-    fortiGuardThreatMap102DevCtrl.$inject = ['$scope', '$interval', '$q', '$rootScope', 'threatMapService', 'widgetBasePath', 'config'];
+    fortiGuardThreatMapEnhanced202DevCtrl.$inject = ['$scope', '$interval', '$q', '$rootScope', 'threatMapService', 'widgetBasePath', 'config'];
 
-    function fortiGuardThreatMap102DevCtrl($scope, $interval, $q, $rootScope, threatMapService, widgetBasePath, config) {
+    function fortiGuardThreatMapEnhanced202DevCtrl($scope, $interval, $q, $rootScope, threatMapService, widgetBasePath, config) {
         var refreshTimer;
         var attackQueue = [];
         var currentQueueIndex = 0;
